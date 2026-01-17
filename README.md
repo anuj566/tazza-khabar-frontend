@@ -44,25 +44,6 @@ Android Studio Ladybug (or newer)
 
 JDK 17 or higher
 
-Installation
-Clone the repository:
-
-Bash
-
-git clone [https://github.com/anuj566/taaza-khabar-frontend](https://github.com/anuj566/taaza-khabar-frontend)
-Open in Android Studio: Open Android Studio -> File -> Open -> Select the cloned folder.
-
-Sync Gradle: Let Android Studio download the necessary dependencies.
-
-⚠️ Backend Configuration (Important)
-This project relies on a Python Backend to serve news data. The backend repository is currently private.
-
-To run the app locally, you must point the app to a valid API endpoint.
-
-Open the file where your Base URL is defined (usually Constants.kt or inside di/NetworkModule.kt).
-
-Update the BASE_URL to point to your local server (e.g., http://10.0.2.2:5000/ for localhost emulator) or your deployed server URL.
-
 🤝 Contributing
 Contributions are always welcome!
 
